@@ -1,0 +1,1003 @@
+{
+  "workout": {
+    "Beginner": [
+      {
+        "day": "Day 1 — Chest + Biceps",
+        "blocks": [
+          {
+            "title": "Warmup",
+            "exercises": [
+              {
+                "name": "Treadmill (Easy)",
+                "sets": 1,
+                "reps": "5 min",
+                "rpe": 7
+              }
+            ]
+          },
+          {
+            "title": "Chest",
+            "exercises": [
+              {
+                "name": "Incline Chest Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90-120s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Flat Chest Press",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Pec Deck",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "60s"
+              }
+            ]
+          },
+          {
+            "title": "Biceps",
+            "exercises": [
+              {
+                "name": "Preacher Curl",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Incline Dumbbell Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "60s"
+              }
+            ]
+          },
+          {
+            "title": "Brachialis",
+            "exercises": [
+              {
+                "name": "Hammer Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "60s",
+                "technique": "Brachialis focus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 2 — Back + Triceps",
+        "blocks": [
+          {
+            "title": "Warmup",
+            "exercises": [
+              {
+                "name": "Bike (Easy)",
+                "sets": 1,
+                "reps": "4 min",
+                "rpe": 7
+              }
+            ]
+          },
+          {
+            "title": "Back",
+            "exercises": [
+              {
+                "name": "Lat Pulldown",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Seated Row",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "T-Bar Row",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              }
+            ]
+          },
+          {
+            "title": "Triceps",
+            "exercises": [
+              {
+                "name": "Rope Pushdown",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Overhead Rope Extension",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 3 — Legs + Shoulders",
+        "blocks": [
+          {
+            "title": "Legs",
+            "exercises": [
+              {
+                "name": "Leg Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "120s"
+              },
+              {
+                "name": "Hack Squat",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "120s"
+              },
+              {
+                "name": "Leg Extension",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Seated Leg Curl",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          },
+          {
+            "title": "Shoulders",
+            "exercises": [
+              {
+                "name": "Shoulder Press",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Lateral Raise",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 4 — Chest + Arms Pump",
+        "blocks": [
+          {
+            "title": "Chest",
+            "exercises": [
+              {
+                "name": "Incline Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Flat DB Press",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Cable Crossovers",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          },
+          {
+            "title": "Arms",
+            "exercises": [
+              {
+                "name": "Preacher Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Hammer Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Brachialis"
+              },
+              {
+                "name": "Skull Crushers",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Advanced": [
+      {
+        "day": "Day 1 — Chest + Biceps (Adv)",
+        "blocks": [
+          {
+            "title": "Chest",
+            "exercises": [
+              {
+                "name": "Incline Press",
+                "sets": 5,
+                "reps": "8-10",
+                "rpe": 7,
+                "rest": "120s",
+                "technique": "Rest-pause"
+              },
+              {
+                "name": "Flat Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Decline Press",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Cable Fly High to Low",
+                "sets": 3,
+                "reps": "20",
+                "rpe": 7,
+                "rest": "60s",
+                "technique": "Drop last"
+              }
+            ]
+          },
+          {
+            "title": "Biceps",
+            "exercises": [
+              {
+                "name": "Preacher Curl",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Incline DB Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          },
+          {
+            "title": "Brachialis",
+            "exercises": [
+              {
+                "name": "Hammer Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Brachialis focus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 2 — Back + Triceps (Adv)",
+        "blocks": [
+          {
+            "title": "Back",
+            "exercises": [
+              {
+                "name": "Lat Pulldown Wide",
+                "sets": 5,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Seated Row",
+                "sets": 4,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "T-Bar Row",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              }
+            ]
+          },
+          {
+            "title": "Triceps",
+            "exercises": [
+              {
+                "name": "Rope Pushdown",
+                "sets": 4,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Overhead Rope Extension",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 3 — Legs + Shoulders (Adv)",
+        "blocks": [
+          {
+            "title": "Legs",
+            "exercises": [
+              {
+                "name": "Leg Press",
+                "sets": 5,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "120s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Hack Squat",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "120s"
+              },
+              {
+                "name": "Romanian Deadlift",
+                "sets": 4,
+                "reps": "8-10",
+                "rpe": 7,
+                "rest": "120s"
+              },
+              {
+                "name": "Leg Extension",
+                "sets": 3,
+                "reps": "20",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Drop + Partials"
+              }
+            ]
+          },
+          {
+            "title": "Shoulders",
+            "exercises": [
+              {
+                "name": "Shoulder Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Lateral Raise",
+                "sets": 4,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Rear Delt Fly",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 4 — Chest + Arms Pump (Adv)",
+        "blocks": [
+          {
+            "title": "Chest",
+            "exercises": [
+              {
+                "name": "Incline Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s",
+                "technique": "Rest-pause last"
+              },
+              {
+                "name": "Flat DB Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Cable Crossovers",
+                "sets": 4,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          },
+          {
+            "title": "Arms",
+            "exercises": [
+              {
+                "name": "Preacher Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Hammer Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Brachialis"
+              },
+              {
+                "name": "Skull Crushers",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Drop last"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Intermediate": [
+      {
+        "day": "Day 1 — Chest + Biceps",
+        "blocks": [
+          {
+            "title": "Warmup",
+            "exercises": [
+              {
+                "name": "Treadmill (Easy)",
+                "sets": 2,
+                "reps": "5 min",
+                "rpe": 7
+              }
+            ]
+          },
+          {
+            "title": "Chest",
+            "exercises": [
+              {
+                "name": "Incline Chest Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90-120s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Flat Chest Press",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Pec Deck",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "60s"
+              }
+            ]
+          },
+          {
+            "title": "Biceps",
+            "exercises": [
+              {
+                "name": "Preacher Curl",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Incline Dumbbell Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "60s"
+              }
+            ]
+          },
+          {
+            "title": "Brachialis",
+            "exercises": [
+              {
+                "name": "Hammer Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "60s",
+                "technique": "Brachialis focus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 2 — Back + Triceps",
+        "blocks": [
+          {
+            "title": "Warmup",
+            "exercises": [
+              {
+                "name": "Bike (Easy)",
+                "sets": 2,
+                "reps": "4 min",
+                "rpe": 7
+              }
+            ]
+          },
+          {
+            "title": "Back",
+            "exercises": [
+              {
+                "name": "Lat Pulldown",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s",
+                "technique": "Drop last"
+              },
+              {
+                "name": "Seated Row",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "T-Bar Row",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              }
+            ]
+          },
+          {
+            "title": "Triceps",
+            "exercises": [
+              {
+                "name": "Rope Pushdown",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Overhead Rope Extension",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 3 — Legs + Shoulders",
+        "blocks": [
+          {
+            "title": "Legs",
+            "exercises": [
+              {
+                "name": "Leg Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "120s"
+              },
+              {
+                "name": "Hack Squat",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "120s"
+              },
+              {
+                "name": "Leg Extension",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Seated Leg Curl",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          },
+          {
+            "title": "Shoulders",
+            "exercises": [
+              {
+                "name": "Shoulder Press",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Lateral Raise",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Day 4 — Chest + Arms Pump",
+        "blocks": [
+          {
+            "title": "Chest",
+            "exercises": [
+              {
+                "name": "Incline Press",
+                "sets": 4,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Flat DB Press",
+                "sets": 3,
+                "reps": "10-12",
+                "rpe": 7,
+                "rest": "90s"
+              },
+              {
+                "name": "Cable Crossovers",
+                "sets": 3,
+                "reps": "15-20",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          },
+          {
+            "title": "Arms",
+            "exercises": [
+              {
+                "name": "Preacher Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              },
+              {
+                "name": "Hammer Curl",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s",
+                "technique": "Brachialis"
+              },
+              {
+                "name": "Skull Crushers",
+                "sets": 3,
+                "reps": "12-15",
+                "rpe": 7,
+                "rest": "75s"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nutrition": {
+    "Beginner": [
+      {
+        "day": "Day 1",
+        "meals": [
+          {
+            "name": "Meal 1",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "250g Chicken",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "200g Rice",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "Veg",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "1 tbsp Olive oil",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          },
+          {
+            "name": "Meal 2",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "250g Lean Beef",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "250g Potato",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "Salad",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "1 tbsp Olive oil",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          },
+          {
+            "name": "Supplements",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "Whey 2 scoops, Creatine 5g, EAA",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Advanced": [
+      {
+        "day": "Day 1",
+        "meals": [
+          {
+            "name": "Meal 1",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "300g Chicken/Beef",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "250g Rice/Pasta",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "Greens",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          },
+          {
+            "name": "Meal 2",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "300g Beef",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "250g Sweet potato",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "Salad",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "1 tbsp Olive oil",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          },
+          {
+            "name": "Supplements",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "Whey 2 scoops, Creatine 5g, EAA",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Intermediate": [
+      {
+        "day": "Day 1",
+        "meals": [
+          {
+            "name": "Meal 1",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "250g Chicken",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "200g Rice",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "Veg",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "1 tbsp Olive oil",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          },
+          {
+            "name": "Meal 2",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "250g Lean Beef",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "250g Potato",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "Salad",
+                "qty": 1,
+                "unit": "x"
+              },
+              {
+                "item": "1 tbsp Olive oil",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          },
+          {
+            "name": "Supplements",
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "kcal": 0,
+            "ingredients": [
+              {
+                "item": "Whey 2 scoops, Creatine 5g, EAA",
+                "qty": 1,
+                "unit": "x"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
